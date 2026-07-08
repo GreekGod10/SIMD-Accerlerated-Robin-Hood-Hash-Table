@@ -1,0 +1,135 @@
+----------------------------------------------------------------------------------
+Benchmark                                        Time             CPU   Iterations
+----------------------------------------------------------------------------------
+BM_RHMapV2_Insert_Int/1000_mean               6852 ns         6852 ns            5
+BM_RHMapV2_Insert_Int/1000_median             6826 ns         6826 ns            5
+BM_RHMapV2_Insert_Int/1000_stddev             62.1 ns         62.6 ns            5
+BM_RHMapV2_Insert_Int/1000_cv                 0.91 %          0.91 %             5
+BM_RHMapV2_Insert_Int/10000_mean            408388 ns       408359 ns            5
+BM_RHMapV2_Insert_Int/10000_median          407509 ns       407449 ns            5
+BM_RHMapV2_Insert_Int/10000_stddev            2161 ns         2183 ns            5
+BM_RHMapV2_Insert_Int/10000_cv                0.53 %          0.53 %             5
+BM_RHMapV2_Insert_Int/100000_mean          7390144 ns      7389477 ns            5
+BM_RHMapV2_Insert_Int/100000_median        7379933 ns      7379497 ns            5
+BM_RHMapV2_Insert_Int/100000_stddev          29767 ns        29211 ns            5
+BM_RHMapV2_Insert_Int/100000_cv               0.40 %          0.40 %             5
+BM_RHMapV1_Insert_Int/1000_mean               5866 ns         5865 ns            5
+BM_RHMapV1_Insert_Int/1000_median             5865 ns         5865 ns            5
+BM_RHMapV1_Insert_Int/1000_stddev             19.7 ns         20.0 ns            5
+BM_RHMapV1_Insert_Int/1000_cv                 0.34 %          0.34 %             5
+BM_RHMapV1_Insert_Int/10000_mean            175302 ns       175295 ns            5
+BM_RHMapV1_Insert_Int/10000_median          175120 ns       175118 ns            5
+BM_RHMapV1_Insert_Int/10000_stddev             861 ns          860 ns            5
+BM_RHMapV1_Insert_Int/10000_cv                0.49 %          0.49 %             5
+BM_RHMapV1_Insert_Int/100000_mean          3394866 ns      3394725 ns            5
+BM_RHMapV1_Insert_Int/100000_median        3393234 ns      3392930 ns            5
+BM_RHMapV1_Insert_Int/100000_stddev          30212 ns        30205 ns            5
+BM_RHMapV1_Insert_Int/100000_cv               0.89 %          0.89 %             5
+BM_Absl_Insert_Int/1000_mean                 16337 ns        16336 ns            5
+BM_Absl_Insert_Int/1000_median               16254 ns        16254 ns            5
+BM_Absl_Insert_Int/1000_stddev                 119 ns          119 ns            5
+BM_Absl_Insert_Int/1000_cv                    0.73 %          0.73 %             5
+BM_Absl_Insert_Int/10000_mean               149055 ns       149034 ns            5
+BM_Absl_Insert_Int/10000_median             149029 ns       149024 ns            5
+BM_Absl_Insert_Int/10000_stddev                221 ns          188 ns            5
+BM_Absl_Insert_Int/10000_cv                   0.15 %          0.13 %             5
+BM_Absl_Insert_Int/100000_mean             1446753 ns      1446514 ns            5
+BM_Absl_Insert_Int/100000_median           1445523 ns      1445503 ns            5
+BM_Absl_Insert_Int/100000_stddev              3183 ns         3324 ns            5
+BM_Absl_Insert_Int/100000_cv                  0.22 %          0.23 %             5
+BM_RHMapV2_LookupHit_Int/1000_mean            2.61 ns         2.61 ns            5
+BM_RHMapV2_LookupHit_Int/1000_median          2.60 ns         2.60 ns            5
+BM_RHMapV2_LookupHit_Int/1000_stddev         0.026 ns        0.026 ns            5
+BM_RHMapV2_LookupHit_Int/1000_cv              1.00 %          1.00 %             5
+BM_RHMapV2_LookupHit_Int/10000_mean           9.84 ns         9.84 ns            5
+BM_RHMapV2_LookupHit_Int/10000_median         9.82 ns         9.82 ns            5
+BM_RHMapV2_LookupHit_Int/10000_stddev        0.078 ns        0.078 ns            5
+BM_RHMapV2_LookupHit_Int/10000_cv             0.80 %          0.80 %             5
+BM_RHMapV2_LookupHit_Int/100000_mean          8.38 ns         8.38 ns            5
+BM_RHMapV2_LookupHit_Int/100000_median        8.36 ns         8.35 ns            5
+BM_RHMapV2_LookupHit_Int/100000_stddev       0.100 ns        0.100 ns            5
+BM_RHMapV2_LookupHit_Int/100000_cv            1.19 %          1.19 %             5
+BM_RHMapV1_LookupHit_Int/1000_mean            2.62 ns         2.62 ns            5
+BM_RHMapV1_LookupHit_Int/1000_median          2.62 ns         2.62 ns            5
+BM_RHMapV1_LookupHit_Int/1000_stddev         0.002 ns        0.002 ns            5
+BM_RHMapV1_LookupHit_Int/1000_cv              0.06 %          0.06 %             5
+BM_RHMapV1_LookupHit_Int/10000_mean           8.81 ns         8.81 ns            5
+BM_RHMapV1_LookupHit_Int/10000_median         8.74 ns         8.74 ns            5
+BM_RHMapV1_LookupHit_Int/10000_stddev        0.185 ns        0.185 ns            5
+BM_RHMapV1_LookupHit_Int/10000_cv             2.10 %          2.10 %             5
+BM_RHMapV1_LookupHit_Int/100000_mean          7.69 ns         7.69 ns            5
+BM_RHMapV1_LookupHit_Int/100000_median        7.67 ns         7.67 ns            5
+BM_RHMapV1_LookupHit_Int/100000_stddev       0.039 ns        0.038 ns            5
+BM_RHMapV1_LookupHit_Int/100000_cv            0.50 %          0.50 %             5
+BM_Absl_LookupHit_Int/1000_mean               3.19 ns         3.19 ns            5
+BM_Absl_LookupHit_Int/1000_median             3.19 ns         3.19 ns            5
+BM_Absl_LookupHit_Int/1000_stddev            0.008 ns        0.008 ns            5
+BM_Absl_LookupHit_Int/1000_cv                 0.25 %          0.25 %             5
+BM_Absl_LookupHit_Int/10000_mean              3.27 ns         3.27 ns            5
+BM_Absl_LookupHit_Int/10000_median            3.27 ns         3.27 ns            5
+BM_Absl_LookupHit_Int/10000_stddev           0.003 ns        0.003 ns            5
+BM_Absl_LookupHit_Int/10000_cv                0.10 %          0.10 %             5
+BM_Absl_LookupHit_Int/100000_mean             4.32 ns         4.32 ns            5
+BM_Absl_LookupHit_Int/100000_median           4.34 ns         4.34 ns            5
+BM_Absl_LookupHit_Int/100000_stddev          0.037 ns        0.037 ns            5
+BM_Absl_LookupHit_Int/100000_cv               0.85 %          0.85 %             5
+BM_RHMapV2_LookupMiss_Int/1000_mean           2.61 ns         2.61 ns            5
+BM_RHMapV2_LookupMiss_Int/1000_median         2.61 ns         2.61 ns            5
+BM_RHMapV2_LookupMiss_Int/1000_stddev        0.004 ns        0.004 ns            5
+BM_RHMapV2_LookupMiss_Int/1000_cv             0.16 %          0.16 %             5
+BM_RHMapV2_LookupMiss_Int/10000_mean          11.3 ns         11.3 ns            5
+BM_RHMapV2_LookupMiss_Int/10000_median        11.3 ns         11.3 ns            5
+BM_RHMapV2_LookupMiss_Int/10000_stddev       0.123 ns        0.123 ns            5
+BM_RHMapV2_LookupMiss_Int/10000_cv            1.09 %          1.09 %             5
+BM_RHMapV2_LookupMiss_Int/100000_mean         14.3 ns         14.3 ns            5
+BM_RHMapV2_LookupMiss_Int/100000_median       14.2 ns         14.2 ns            5
+BM_RHMapV2_LookupMiss_Int/100000_stddev      0.135 ns        0.135 ns            5
+BM_RHMapV2_LookupMiss_Int/100000_cv           0.95 %          0.95 %             5
+BM_RHMapV1_LookupMiss_Int/1000_mean           2.74 ns         2.74 ns            5
+BM_RHMapV1_LookupMiss_Int/1000_median         2.74 ns         2.74 ns            5
+BM_RHMapV1_LookupMiss_Int/1000_stddev        0.006 ns        0.006 ns            5
+BM_RHMapV1_LookupMiss_Int/1000_cv             0.23 %          0.22 %             5
+BM_RHMapV1_LookupMiss_Int/10000_mean          18.7 ns         18.7 ns            5
+BM_RHMapV1_LookupMiss_Int/10000_median        18.7 ns         18.7 ns            5
+BM_RHMapV1_LookupMiss_Int/10000_stddev       0.033 ns        0.033 ns            5
+BM_RHMapV1_LookupMiss_Int/10000_cv            0.18 %          0.18 %             5
+BM_RHMapV1_LookupMiss_Int/100000_mean         14.2 ns         14.2 ns            5
+BM_RHMapV1_LookupMiss_Int/100000_median       14.2 ns         14.2 ns            5
+BM_RHMapV1_LookupMiss_Int/100000_stddev      0.010 ns        0.009 ns            5
+BM_RHMapV1_LookupMiss_Int/100000_cv           0.07 %          0.06 %             5
+BM_Absl_LookupMiss_Int/1000_mean              2.85 ns         2.85 ns            5
+BM_Absl_LookupMiss_Int/1000_median            2.85 ns         2.85 ns            5
+BM_Absl_LookupMiss_Int/1000_stddev           0.013 ns        0.013 ns            5
+BM_Absl_LookupMiss_Int/1000_cv                0.47 %          0.45 %             5
+BM_Absl_LookupMiss_Int/10000_mean             3.14 ns         3.14 ns            5
+BM_Absl_LookupMiss_Int/10000_median           3.13 ns         3.13 ns            5
+BM_Absl_LookupMiss_Int/10000_stddev          0.018 ns        0.018 ns            5
+BM_Absl_LookupMiss_Int/10000_cv               0.57 %          0.57 %             5
+BM_Absl_LookupMiss_Int/100000_mean            7.94 ns         7.94 ns            5
+BM_Absl_LookupMiss_Int/100000_median          7.93 ns         7.93 ns            5
+BM_Absl_LookupMiss_Int/100000_stddev         0.018 ns        0.018 ns            5
+BM_Absl_LookupMiss_Int/100000_cv              0.23 %          0.23 %             5
+BM_RHMapV2_ProbeLength/1000_mean              1464 ns         1463 ns            5 avg_probe_len=1.518 max_probe_len=5
+BM_RHMapV2_ProbeLength/1000_median            1464 ns         1463 ns            5 avg_probe_len=1.518 max_probe_len=5
+BM_RHMapV2_ProbeLength/1000_stddev            1.28 ns         1.54 ns            5 avg_probe_len=0 max_probe_len=41.65n
+BM_RHMapV2_ProbeLength/1000_cv                0.09 %          0.11 %             5 avg_probe_len=0.00% max_probe_len=0.00%
+BM_RHMapV2_ProbeLength/10000_mean            31420 ns        31415 ns            5 avg_probe_len=1.77391 max_probe_len=11
+BM_RHMapV2_ProbeLength/10000_median          31434 ns        31414 ns            5 avg_probe_len=1.77391 max_probe_len=11
+BM_RHMapV2_ProbeLength/10000_stddev            353 ns          353 ns            5 avg_probe_len=0 max_probe_len=91.63n
+BM_RHMapV2_ProbeLength/10000_cv               1.12 %          1.12 %             5 avg_probe_len=0.00% max_probe_len=0.00%
+BM_RHMapV2_ProbeLength/100000_mean          823939 ns       823795 ns            5 avg_probe_len=1.30121 max_probe_len=7
+BM_RHMapV2_ProbeLength/100000_median        823871 ns       823280 ns            5 avg_probe_len=1.30121 max_probe_len=7
+BM_RHMapV2_ProbeLength/100000_stddev          6086 ns         6085 ns            5 avg_probe_len=10.839n max_probe_len=58.31n
+BM_RHMapV2_ProbeLength/100000_cv              0.74 %          0.74 %             5 avg_probe_len=0.00% max_probe_len=0.00%
+BM_RHMapV1_ProbeLength/1000_mean              1466 ns         1465 ns            5 avg_probe_len=1.518 max_probe_len=12
+BM_RHMapV1_ProbeLength/1000_median            1468 ns         1467 ns            5 avg_probe_len=1.518 max_probe_len=12
+BM_RHMapV1_ProbeLength/1000_stddev            6.38 ns         6.26 ns            5 avg_probe_len=0 max_probe_len=99.96n
+BM_RHMapV1_ProbeLength/1000_cv                0.44 %          0.43 %             5 avg_probe_len=0.00% max_probe_len=0.00%
+BM_RHMapV1_ProbeLength/10000_mean            31606 ns        31594 ns            5 avg_probe_len=1.77391 max_probe_len=41
+BM_RHMapV1_ProbeLength/10000_median          31614 ns        31613 ns            5 avg_probe_len=1.77391 max_probe_len=41
+BM_RHMapV1_ProbeLength/10000_stddev            231 ns          250 ns            5 avg_probe_len=0 max_probe_len=341.53n
+BM_RHMapV1_ProbeLength/10000_cv               0.73 %          0.79 %             5 avg_probe_len=0.00% max_probe_len=0.00%
+BM_RHMapV1_ProbeLength/100000_mean          799586 ns       799544 ns            5 avg_probe_len=1.30121 max_probe_len=17
+BM_RHMapV1_ProbeLength/100000_median        797438 ns       797414 ns            5 avg_probe_len=1.30121 max_probe_len=17
+BM_RHMapV1_ProbeLength/100000_stddev          4987 ns         4932 ns            5 avg_probe_len=10.839n max_probe_len=141.61n
+BM_RHMapV1_ProbeLength/100000_cv              0.62 %          0.62 %             5 avg_probe_len=0.00% max_probe_len=0.00%

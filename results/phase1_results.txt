@@ -1,0 +1,123 @@
+------------------------------------------------------------------------------------------
+Benchmark                                                Time             CPU   Iterations
+------------------------------------------------------------------------------------------
+BM_RHMap_Insert_Int/1000_mean                         4326 ns         4325 ns            5
+BM_RHMap_Insert_Int/1000_median                       4331 ns         4331 ns            5
+BM_RHMap_Insert_Int/1000_stddev                       44.1 ns         44.7 ns            5
+BM_RHMap_Insert_Int/1000_cv                           1.02 %          1.03 %             5
+BM_RHMap_Insert_Int/10000_mean                      203654 ns       203638 ns            5
+BM_RHMap_Insert_Int/10000_median                    203626 ns       203619 ns            5
+BM_RHMap_Insert_Int/10000_stddev                       654 ns          664 ns            5
+BM_RHMap_Insert_Int/10000_cv                          0.32 %          0.33 %             5
+BM_RHMap_Insert_Int/100000_mean                    3893498 ns      3893214 ns            5
+BM_RHMap_Insert_Int/100000_median                  3895396 ns      3895185 ns            5
+BM_RHMap_Insert_Int/100000_stddev                    57227 ns        56986 ns            5
+BM_RHMap_Insert_Int/100000_cv                         1.47 %          1.46 %             5
+BM_StdUnorderedMap_Insert_Int/1000_mean              32323 ns        32322 ns            5
+BM_StdUnorderedMap_Insert_Int/1000_median            32088 ns        32087 ns            5
+BM_StdUnorderedMap_Insert_Int/1000_stddev              552 ns          552 ns            5
+BM_StdUnorderedMap_Insert_Int/1000_cv                 1.71 %          1.71 %             5
+BM_StdUnorderedMap_Insert_Int/10000_mean            408426 ns       408338 ns            5
+BM_StdUnorderedMap_Insert_Int/10000_median          408579 ns       408550 ns            5
+BM_StdUnorderedMap_Insert_Int/10000_stddev             585 ns          646 ns            5
+BM_StdUnorderedMap_Insert_Int/10000_cv                0.14 %          0.16 %             5
+BM_StdUnorderedMap_Insert_Int/100000_mean          6264015 ns      6263826 ns            5
+BM_StdUnorderedMap_Insert_Int/100000_median        6267914 ns      6267927 ns            5
+BM_StdUnorderedMap_Insert_Int/100000_stddev          26764 ns        26686 ns            5
+BM_StdUnorderedMap_Insert_Int/100000_cv               0.43 %          0.43 %             5
+BM_AbslFlatHashMap_Insert_Int/1000_mean              13840 ns        13840 ns            5
+BM_AbslFlatHashMap_Insert_Int/1000_median            13698 ns        13697 ns            5
+BM_AbslFlatHashMap_Insert_Int/1000_stddev              256 ns          256 ns            5
+BM_AbslFlatHashMap_Insert_Int/1000_cv                 1.85 %          1.85 %             5
+BM_AbslFlatHashMap_Insert_Int/10000_mean            126196 ns       126190 ns            5
+BM_AbslFlatHashMap_Insert_Int/10000_median          126147 ns       126143 ns            5
+BM_AbslFlatHashMap_Insert_Int/10000_stddev             426 ns          424 ns            5
+BM_AbslFlatHashMap_Insert_Int/10000_cv                0.34 %          0.34 %             5
+BM_AbslFlatHashMap_Insert_Int/100000_mean          1236746 ns      1236704 ns            5
+BM_AbslFlatHashMap_Insert_Int/100000_median        1232220 ns      1232205 ns            5
+BM_AbslFlatHashMap_Insert_Int/100000_stddev           9613 ns         9618 ns            5
+BM_AbslFlatHashMap_Insert_Int/100000_cv               0.78 %          0.78 %             5
+BM_RHMap_LookupHit_Int/1000_mean                      2.26 ns         2.26 ns            5
+BM_RHMap_LookupHit_Int/1000_median                    2.26 ns         2.26 ns            5
+BM_RHMap_LookupHit_Int/1000_stddev                   0.005 ns        0.005 ns            5
+BM_RHMap_LookupHit_Int/1000_cv                        0.23 %          0.23 %             5
+BM_RHMap_LookupHit_Int/10000_mean                     6.28 ns         6.28 ns            5
+BM_RHMap_LookupHit_Int/10000_median                   6.16 ns         6.16 ns            5
+BM_RHMap_LookupHit_Int/10000_stddev                  0.174 ns        0.175 ns            5
+BM_RHMap_LookupHit_Int/10000_cv                       2.78 %          2.79 %             5
+BM_RHMap_LookupHit_Int/100000_mean                    6.24 ns         6.24 ns            5
+BM_RHMap_LookupHit_Int/100000_median                  6.22 ns         6.21 ns            5
+BM_RHMap_LookupHit_Int/100000_stddev                 0.063 ns        0.064 ns            5
+BM_RHMap_LookupHit_Int/100000_cv                      1.02 %          1.02 %             5
+BM_StdUnorderedMap_LookupHit_Int/1000_mean            5.34 ns         5.34 ns            5
+BM_StdUnorderedMap_LookupHit_Int/1000_median          5.34 ns         5.34 ns            5
+BM_StdUnorderedMap_LookupHit_Int/1000_stddev         0.006 ns        0.007 ns            5
+BM_StdUnorderedMap_LookupHit_Int/1000_cv              0.12 %          0.14 %             5
+BM_StdUnorderedMap_LookupHit_Int/10000_mean           5.96 ns         5.96 ns            5
+BM_StdUnorderedMap_LookupHit_Int/10000_median         5.95 ns         5.95 ns            5
+BM_StdUnorderedMap_LookupHit_Int/10000_stddev        0.037 ns        0.038 ns            5
+BM_StdUnorderedMap_LookupHit_Int/10000_cv             0.63 %          0.64 %             5
+BM_StdUnorderedMap_LookupHit_Int/100000_mean          12.5 ns         12.5 ns            5
+BM_StdUnorderedMap_LookupHit_Int/100000_median        12.5 ns         12.5 ns            5
+BM_StdUnorderedMap_LookupHit_Int/100000_stddev       0.032 ns        0.032 ns            5
+BM_StdUnorderedMap_LookupHit_Int/100000_cv            0.25 %          0.25 %             5
+BM_AbslFlatHashMap_LookupHit_Int/1000_mean            2.68 ns         2.68 ns            5
+BM_AbslFlatHashMap_LookupHit_Int/1000_median          2.68 ns         2.68 ns            5
+BM_AbslFlatHashMap_LookupHit_Int/1000_stddev         0.004 ns        0.004 ns            5
+BM_AbslFlatHashMap_LookupHit_Int/1000_cv              0.14 %          0.14 %             5
+BM_AbslFlatHashMap_LookupHit_Int/10000_mean           2.76 ns         2.76 ns            5
+BM_AbslFlatHashMap_LookupHit_Int/10000_median         2.75 ns         2.75 ns            5
+BM_AbslFlatHashMap_LookupHit_Int/10000_stddev        0.017 ns        0.017 ns            5
+BM_AbslFlatHashMap_LookupHit_Int/10000_cv             0.61 %          0.61 %             5
+BM_AbslFlatHashMap_LookupHit_Int/100000_mean          3.48 ns         3.48 ns            5
+BM_AbslFlatHashMap_LookupHit_Int/100000_median        3.48 ns         3.48 ns            5
+BM_AbslFlatHashMap_LookupHit_Int/100000_stddev       0.018 ns        0.018 ns            5
+BM_AbslFlatHashMap_LookupHit_Int/100000_cv            0.53 %          0.53 %             5
+BM_RHMap_ProbeLength/1000_mean                        1247 ns         1247 ns            5 avg_probe_len=1.518
+BM_RHMap_ProbeLength/1000_median                      1249 ns         1249 ns            5 avg_probe_len=1.518
+BM_RHMap_ProbeLength/1000_stddev                      3.10 ns         3.04 ns            5 avg_probe_len=0
+BM_RHMap_ProbeLength/1000_cv                          0.25 %          0.24 %             5 avg_probe_len=0.00%
+BM_RHMap_ProbeLength/10000_mean                      26510 ns        26506 ns            5 avg_probe_len=1.77391
+BM_RHMap_ProbeLength/10000_median                    26442 ns        26428 ns            5 avg_probe_len=1.77391
+BM_RHMap_ProbeLength/10000_stddev                      297 ns          297 ns            5 avg_probe_len=0
+BM_RHMap_ProbeLength/10000_cv                         1.12 %          1.12 %             5 avg_probe_len=0.00%
+BM_RHMap_ProbeLength/100000_mean                    677058 ns       677030 ns            5 avg_probe_len=1.30121
+BM_RHMap_ProbeLength/100000_median                  677327 ns       677306 ns            5 avg_probe_len=1.30121
+BM_RHMap_ProbeLength/100000_stddev                    1571 ns         1572 ns            5 avg_probe_len=10.839n
+BM_RHMap_ProbeLength/100000_cv                        0.23 %          0.23 %             5 avg_probe_len=0.00%
+BM_RHMap_LookupMiss_Int/1000_mean                     2.32 ns         2.32 ns            5
+BM_RHMap_LookupMiss_Int/1000_median                   2.32 ns         2.32 ns            5
+BM_RHMap_LookupMiss_Int/1000_stddev                  0.005 ns        0.004 ns            5
+BM_RHMap_LookupMiss_Int/1000_cv                       0.20 %          0.18 %             5
+BM_RHMap_LookupMiss_Int/10000_mean                    18.6 ns         18.6 ns            5
+BM_RHMap_LookupMiss_Int/10000_median                  18.6 ns         18.6 ns            5
+BM_RHMap_LookupMiss_Int/10000_stddev                 0.294 ns        0.294 ns            5
+BM_RHMap_LookupMiss_Int/10000_cv                      1.58 %          1.58 %             5
+BM_RHMap_LookupMiss_Int/100000_mean                   12.1 ns         12.1 ns            5
+BM_RHMap_LookupMiss_Int/100000_median                 12.1 ns         12.1 ns            5
+BM_RHMap_LookupMiss_Int/100000_stddev                0.019 ns        0.017 ns            5
+BM_RHMap_LookupMiss_Int/100000_cv                     0.16 %          0.14 %             5
+BM_StdUnorderedMap_LookupMiss_Int/1000_mean           6.48 ns         6.48 ns            5
+BM_StdUnorderedMap_LookupMiss_Int/1000_median         6.48 ns         6.48 ns            5
+BM_StdUnorderedMap_LookupMiss_Int/1000_stddev        0.007 ns        0.007 ns            5
+BM_StdUnorderedMap_LookupMiss_Int/1000_cv             0.10 %          0.11 %             5
+BM_StdUnorderedMap_LookupMiss_Int/10000_mean          11.7 ns         11.7 ns            5
+BM_StdUnorderedMap_LookupMiss_Int/10000_median        11.8 ns         11.8 ns            5
+BM_StdUnorderedMap_LookupMiss_Int/10000_stddev       0.030 ns        0.030 ns            5
+BM_StdUnorderedMap_LookupMiss_Int/10000_cv            0.26 %          0.26 %             5
+BM_StdUnorderedMap_LookupMiss_Int/100000_mean         18.9 ns         18.9 ns            5
+BM_StdUnorderedMap_LookupMiss_Int/100000_median       18.9 ns         18.9 ns            5
+BM_StdUnorderedMap_LookupMiss_Int/100000_stddev      0.046 ns        0.046 ns            5
+BM_StdUnorderedMap_LookupMiss_Int/100000_cv           0.24 %          0.25 %             5
+BM_AbslFlatHashMap_LookupMiss_Int/1000_mean           2.39 ns         2.39 ns            5
+BM_AbslFlatHashMap_LookupMiss_Int/1000_median         2.39 ns         2.39 ns            5
+BM_AbslFlatHashMap_LookupMiss_Int/1000_stddev        0.023 ns        0.024 ns            5
+BM_AbslFlatHashMap_LookupMiss_Int/1000_cv             0.98 %          0.99 %             5
+BM_AbslFlatHashMap_LookupMiss_Int/10000_mean          2.56 ns         2.56 ns            5
+BM_AbslFlatHashMap_LookupMiss_Int/10000_median        2.55 ns         2.55 ns            5
+BM_AbslFlatHashMap_LookupMiss_Int/10000_stddev       0.011 ns        0.011 ns            5
+BM_AbslFlatHashMap_LookupMiss_Int/10000_cv            0.42 %          0.42 %             5
+BM_AbslFlatHashMap_LookupMiss_Int/100000_mean         6.86 ns         6.85 ns            5
+BM_AbslFlatHashMap_LookupMiss_Int/100000_median       6.86 ns         6.86 ns            5
+BM_AbslFlatHashMap_LookupMiss_Int/100000_stddev      0.030 ns        0.030 ns            5
+BM_AbslFlatHashMap_LookupMiss_Int/100000_cv           0.44 %          0.44 %             5
